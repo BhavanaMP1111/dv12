@@ -1,0 +1,24 @@
+12. Amazon prime dataset for power Bi Git hub 
+Amazon prime title.csv download 
+1.Donut chart - legend - type
+Value - count of title
+Type ali expand check box- movie and TV shows 
+
+2. Line chart - 
+X - release year
+Y - count of title
+Legend - type.
+
+3.clustered bar chart3
+X - listed in 
+Y - count of title 
+Filter listed in expand . Type - top N = 10 
+By value - drag title drop - count of title - apply filter. 
+
+4.Click filled map.
+Drag country - location
+Modeling new measure 
+count show id = COUNT(amazo prime_titles [release_year])
+Select on map , Count show id , country tick . Note drag on that map it'll show id...
+
+5. Click tabel - select description and title
